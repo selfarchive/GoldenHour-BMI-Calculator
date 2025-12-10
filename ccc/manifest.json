@@ -1,0 +1,16 @@
+{
+  "short_name": "GoldenHour",
+  "name": "GoldenHour BMI Dog Health",
+  "icons": [
+    {
+      "src": "logo.png",
+      "sizes": "192x192 512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#fff8f0",
+  "background_color": "#fff8f0",
+  "orientation": "portrait"
+}

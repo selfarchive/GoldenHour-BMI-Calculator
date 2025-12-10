@@ -1,0 +1,5 @@
+{
+  "name": "Copy of GoldenHour BMI - Dog Health Assistant",
+  "description": "Smart Dog BMI Calculator using Gemini AI to provide breed-specific weight analysis, diet advice, and exercise plans.",
+  "requestFramePermissions": []
+}
